@@ -117,6 +117,110 @@ python3 zenfolio_agent.py tools     # list Cotlet.dev tools
 python3 zenfolio_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Zenfolio
+
+These are real jobs Zenfolio users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Zenfolio account.
+
+### Galleries and archives
+
+#### Can ChatGPT or Claude download the originals of every gallery in my Zenfolio account and tell me which ones are archived?
+
+Partly. Zenfolio sends the originals of one gallery at a time as a link by email, with no single download for the whole account. With Cotlet, your agent goes gallery by gallery in your signed-in account, starts each download and lists which galleries are archived.
+
+Ask your agent: "List every gallery in my Zenfolio account with its status, start the download of the originals for each one, and tell me which are archived."
+
+#### Can ChatGPT or Claude list my archived Zenfolio galleries and request a restore for the ones my clients still open?
+
+Yes. With Cotlet, your agent reads the Galleries screen in your Zenfolio account, lists the archived galleries with their dates and prepares a restore request for each one you pick. Zenfolio support handles the restore. Nothing is requested until you say yes.
+
+Ask your agent: "List my archived Zenfolio galleries with their dates and draft a restore request for the Reyes wedding and the Okafor engagement. Show me before you send."
+
+As an API endpoint: Yes. Save the archived gallery list as an endpoint in Cotlet and call it every month from n8n, Make or Zapier to get it in a Google Sheet.
+
+#### Can ChatGPT or Claude open my restored Zenfolio galleries and flag any photo that is not mine or not from that shoot?
+
+Partly. With Cotlet, your agent opens each restored gallery in your signed-in Zenfolio account, looks at the photos and flags the ones that look out of place, such as another location or a different client. It only reads, and you make the final call on each flag.
+
+Ask your agent: "Open my restored Zenfolio gallery for the Walsh anniversary and flag any photo that does not look like it is from that shoot."
+
+### Orders and sales
+
+#### Can ChatGPT or Claude show this week's unpaid, stuck or problem Zenfolio orders and draft a reply to each customer?
+
+Yes. With Cotlet, your agent reads Selling > Orders in your Zenfolio account, lists this week's orders that are unpaid, stuck or have a problem, and drafts a reply for each customer. Nothing is sent until you say yes.
+
+Ask your agent: "Show my Zenfolio orders from this week that are unpaid, stuck or have a problem, and draft a reply to each customer. Send nothing."
+
+As an API endpoint: Yes. Save the problem order list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get it in your inbox.
+
+#### Can ChatGPT or Claude put this month's Zenfolio orders in a sheet with client, gallery, items, total and payout?
+
+Yes. With Cotlet, your agent reads the month's orders and payouts in your signed-in Zenfolio account and fills a Google Sheet with client, gallery, items, total and payout. It is a copy you keep, so nothing changes in Zenfolio.
+
+Ask your agent: "Put this month's Zenfolio orders in my Google Sheet, one row each with client, gallery, items, total and payout."
+
+As an API endpoint: Yes. Save the monthly read as an endpoint in Cotlet that returns orders as JSON, and call it on the first of each month from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude list my self-fulfilled Zenfolio orders that are waiting for me, with sizes and shipping address?
+
+Yes. With Cotlet, your agent reads the self-fulfilled orders in your Zenfolio Selling screens and lists the ones waiting for you, with the print sizes and shipping address of each customer. It only reads, so nothing changes in Zenfolio.
+
+Ask your agent: "List my Zenfolio self-fulfilled orders that are waiting for me, with print sizes, quantity and shipping address."
+
+As an API endpoint: Yes. Save the order list as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get your print list by email.
+
+### Campaigns and price lists
+
+#### Can ChatGPT or Claude find the Zenfolio clients who opened a gallery but bought nothing and set up a reminder campaign?
+
+Partly. Zenfolio has client marketing campaigns under Marketing. With Cotlet, your agent lists the galleries that clients opened without buying, enrolls the one you pick in a campaign and shows you the email first. Nothing changes until you say yes.
+
+Ask your agent: "Which Zenfolio clients opened a gallery but bought nothing? Show me the reminder email first and enroll nothing until I approve."
+
+As an API endpoint: Yes. Save the list of galleries with no purchase as an endpoint in Cotlet and call it every week from n8n, Make or Zapier.
+
+#### Can ChatGPT or Claude show which Zenfolio galleries use which price list and which lack my 8x10 or album?
+
+Yes. With Cotlet, your agent reads your galleries and the price lists under Selling in your Zenfolio account, lists which gallery uses which price list and flags the lists that lack an 8x10 or an album. It only reads, so nothing changes in Zenfolio.
+
+Ask your agent: "Show which of my Zenfolio galleries use which price list and flag the galleries whose price list has no 8x10 or no album."
+
+As an API endpoint: Yes. Save the audit as an endpoint in Cotlet that returns galleries with their price list as JSON, and call it monthly from n8n, Make or a script.
+
+### Bookings and contacts
+
+#### Can ChatGPT or Claude list my new Zenfolio BookMe bookings and check that each has a gallery and a contact?
+
+Yes. With Cotlet, your agent reads the new BookMe bookings in your Zenfolio account, checks each one for a matching gallery and contact and lists what is missing. It only reads, so nothing changes in Zenfolio.
+
+Ask your agent: "List my new Zenfolio BookMe bookings from the last 7 days and say for each whether it has a gallery and a contact."
+
+As an API endpoint: Yes. Save the booking check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the gaps by email.
+
+#### Can ChatGPT or Claude export my Zenfolio contacts and mark who ordered prints in the last 12 months?
+
+Yes. With Cotlet, your agent reads the Contacts screen and the orders of the last 12 months in your signed-in Zenfolio account and gives you a sheet of contacts with a column for who ordered prints. It only reads, so nothing changes in Zenfolio.
+
+Ask your agent: "Export my Zenfolio contacts to a sheet and add a column that says whether each one ordered prints in the last 12 months."
+
+As an API endpoint: Yes. Save the contact read as an endpoint in Cotlet that returns contacts with an ordered flag as JSON, and call it monthly from n8n, Make or Zapier.
+
+### Account and admin
+
+#### Can ChatGPT or Claude show my Zenfolio plan, renewal date and open charges and prepare the cancellation steps?
+
+Yes. With Cotlet, your agent reads your plan, renewal date and charges in the Zenfolio account screens and writes out the cancellation steps in order. The cancellation itself stays with you, because Cotlet does not pay or change a plan.
+
+Ask your agent: "Show my Zenfolio plan, renewal date and any open charges, and write the steps to cancel the account. Do not cancel anything."
+
+#### Can AI keep my Zenfolio account tidy so I spend less time on admin?
+
+Partly. Zenfolio has Zia, an assistant inside the product that answers questions from your account data. With Cotlet, ChatGPT or Claude also works across your other tools: a weekly check of orders to chase, archived galleries and bookings without a gallery. Nothing changes until you say yes.
+
+Ask your agent: "Check my Zenfolio account and list orders to chase, archived galleries clients still open and bookings with no gallery in one short summary."
+
+As an API endpoint: Yes. Save the weekly check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get one summary in your inbox.
+
 ## Questions from Zenfolio users
 
 **Does Zenfolio have an API?**
