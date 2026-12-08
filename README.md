@@ -173,7 +173,7 @@ As an API endpoint: Yes. Save the order list as an endpoint in Cotlet and call i
 
 #### Can ChatGPT or Claude find the Zenfolio clients who opened a gallery but bought nothing and set up a reminder campaign?
 
-Partly. Zenfolio has client marketing campaigns under Marketing. With Cotlet, your agent lists the galleries that clients opened without buying, enrolls the one you pick in a campaign and shows you the email first. Nothing changes until you say yes.
+Yes. Zenfolio has client marketing campaigns under Marketing. With Cotlet, an automation checks every day in the cloud for galleries clients opened without buying and enrolls those clients in the reminder campaign you chose. Nothing is enrolled until you say yes to the rule once. After that it runs on its own, with your computer off.
 
 Ask your agent: "Which Zenfolio clients opened a gallery but bought nothing? Show me the reminder email first and enroll nothing until I approve."
 
@@ -215,7 +215,7 @@ Ask your agent: "Show my Zenfolio plan, renewal date and any open charges, and w
 
 #### Can AI keep my Zenfolio account tidy so I spend less time on admin?
 
-Partly. Zenfolio has Zia, an assistant inside the product that answers questions from your account data. With Cotlet, ChatGPT or Claude also works across your other tools: a weekly check of orders to chase, archived galleries and bookings without a gallery. Nothing changes until you say yes.
+Yes. Zenfolio has Zia, an assistant inside the product that answers questions from your account data. With Cotlet, ChatGPT or Claude also works across your other tools: an automation checks every week in the cloud for orders to chase, archived galleries and bookings without a gallery, and sends you one short summary. Nothing changes until you say yes.
 
 Ask your agent: "Check my Zenfolio account and list orders to chase, archived galleries clients still open and bookings with no gallery in one short summary."
 
